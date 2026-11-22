@@ -7,3 +7,5 @@ class Responsesignal(Enum):
     UNAUTHORIZED = "Unauthorized"
     FORBIDDEN = "Forbidden"
     BAD_REQUEST = "Bad Request"
+    processing_error = "Processing Error"
+    processing_success = "Processing Success"
